@@ -1,2 +1,2 @@
-# Ziqthlon-Academy
+# Ziathlon-Academy
 Academy
