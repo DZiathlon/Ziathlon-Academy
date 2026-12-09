@@ -1,2 +1,1 @@
-# Ziathlon-Academy
-Academy
+https://dziathlon.github.io/Ziathlon-Academy/
