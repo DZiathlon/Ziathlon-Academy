@@ -1,0 +1,2 @@
+# Ziqthlon-Academy
+Academy
